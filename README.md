@@ -6,10 +6,10 @@ A simple and interactive **burger-selling clicker game** built using HTML, CSS, 
 
 ## 👥 Group 8 Members
 
-1. Alenzo Leksana (00000072421)  
-2. Ghina Syarifa Deswita (00000072103)  
-3. Muhammad Ravindra Mahesandra (00000072501)  
-4. Zabrina Devta Fisabilillah (00000072715)  
+1. Alenzo Leksana  
+2. Ghina Syarifa Deswita  
+3. Muhammad Ravindra Mahesandra  
+4. Zabrina Devta Fisabilillah  
 
 ---
 
