@@ -13,12 +13,6 @@ A simple and interactive **burger-selling clicker game** built using HTML, CSS, 
 
 ---
 
-## 💡 Recommended Browser
-
-> We recommend using **Microsoft Edge** for best performance and compatibility.
-
----
-
 ## 🎮 Game Features & Rules
 
 ### 🔧 Store Upgrade
