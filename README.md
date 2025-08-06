@@ -1,4 +1,4 @@
-# 🍔 Burger Clicker Game – Web-Based Upgrade Simulation
+# 🍔 Burger Clicker Game Web-Based
 
 A simple and interactive **burger-selling clicker game** built using HTML, CSS, Bootsrtap, and JavaScript, developed by **Group 8** as part of a web programming project. This game allows players to simulate running a burger shop, earn money through clicks, and perform upgrades to boost income.
 
